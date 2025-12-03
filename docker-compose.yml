@@ -5,7 +5,3 @@ services:
       - "8000:8000"
     env_file:
       - ./app/.env
-    environment:
-      # This overrides the DB_HOST in your .env file to point to the 'db' service below
-      - DB_HOST=db 
-
